@@ -1,0 +1,17 @@
+def pos_neg(a, b, negative):
+  if ((a<0) != (b<0)) and not negative:
+    return True
+  elif (a < 0 and b<0) and not negative:
+    return False
+  elif (a< 0 and b<0) and negative:
+    return True
+  elif ((a<0) != (b<0)) and negative:
+    return False
+  elif (a>0 and b>0) and not negative:
+    return False
+  elif (a>0 and b>0) and negative:
+    return False
+  elif (a==0) or (b==0) and negative:
+    return False
+  elif (a==0) or (b==0) and not negative:
+    return False
