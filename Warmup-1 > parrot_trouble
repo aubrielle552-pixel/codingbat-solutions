@@ -1,0 +1,7 @@
+def parrot_trouble(talking, hour):
+  if 7 <= hour <= 20 and talking:
+    return False
+  elif not talking:
+    return False
+  else:
+    return True
